@@ -176,6 +176,14 @@ video{width:100%;background:#000}
 .quotes blockquote::before{content:"”";display:block;font-size:3.4rem;line-height:.7;color:var(--gold);font-weight:900;margin-bottom:10px}
 .quotes figcaption{margin-top:16px;font-size:15px;color:var(--soft)}
 .quotes figcaption b{display:block;color:var(--gold);font-size:16px}
+.wall-src{margin-top:10px;font-size:15.5px;color:var(--soft)}
+.wall-src a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+.wall{column-count:2;column-gap:clamp(28px,5vw,64px);margin-top:20px;border-top:1px solid var(--line-dark)}
+.wall figure{break-inside:avoid;padding:26px 0;border-bottom:1px solid var(--line-dark)}
+.wall blockquote{font-family:var(--serif);font-weight:500;font-size:1.05rem;line-height:1.7;color:var(--white)}
+.wall blockquote::before{content:"”";display:block;font-size:3rem;line-height:.7;color:var(--gold);font-weight:900;margin-bottom:8px}
+.wall figcaption{margin-top:14px;font-size:15px;color:var(--soft)}
+.wall figcaption b{display:block;color:var(--gold);font-size:16px}
 .proof{margin-top:34px;font-size:15.5px;color:var(--soft)}
 
 /* faq */
@@ -215,6 +223,7 @@ footer a{color:var(--soft)}
   .step{grid-template-columns:1fr;gap:14px;padding:30px 0}
   .step .num{display:flex;align-items:baseline;gap:12px;font-size:3.4rem}
   .step .num small{margin:0}
+  .wall{column-count:1}
   .trio,.quotes,.outs,.env{grid-template-columns:1fr}
   .trio div+div,.quotes figure+figure{padding-inline-start:0;border-inline-start:0;border-top:1px solid var(--line-dark);margin-top:28px}
   .trio div,.quotes figure{padding-inline-end:0}
@@ -469,13 +478,26 @@ footer a{color:var(--soft)}
         <div class="cta-row" style="margin-top:28px"><a class="btn" href="#" data-wa data-place="about">בואו נדבר</a></div>
       </div>
     </div>
-    <h3 class="quotes-h rv">מה אומרים משתתפי הסדנאות של קובי</h3>
-    <div class="quotes rv">
-      <figure><blockquote>קובי מומחה בליווי עסקים, ייעוץ ואימון עסקי… ממליצה בחום לכל מי שרוצה להגדיל הכנסות ולקוחות להתייעץ איתו.</blockquote><figcaption><b>גל זילברמן ניסים</b>ייעוץ תקשורת אסטרטגית, קשרי משקיעים וגיוס הון</figcaption></figure>
-      <figure><blockquote>התחלתי ליישם עוד בזמן הסדנה והתובנות מלוות אותי בעשייה.</blockquote><figcaption><b>שרית קורץ דידי</b>מלווה מנהלים לבניית נוכחות וכריזמה</figcaption></figure>
-      <figure><blockquote>קובי מקצוען ברמות הגבוהות ביותר ומעביר את האינפורמציה בצורה נעימה מאוד ובגובה העיניים.</blockquote><figcaption><b>דודי נאמן</b>מאמן לפרודוקטיביות, עובדים ומנהלים</figcaption></figure>
+    <h3 class="quotes-h rv">מה אומרים משתתפי הסדנאות וההרצאות של קובי</h3>
+    <p class="wall-src rv">מתוך <a href="https://il.linkedin.com/in/hayonkoby" rel="noopener" target="_blank">פרופיל הלינקדאין של קובי</a></p>
+    <div class="wall rv">
+      <figure><blockquote>קובי מומחה בליווי עסקים, ייעוץ ואימון עסקי לצד המומחיות בלינקדאין שמקדמת את העשייה העסקית לתוצאות אפקטיביות בזמן קצר. קובי הדריך אותי בסדנת לינקדאין מתקדמת וגם בליווי אישי שאפשר לי להגדיל את הקשרים שלי עם קהל היעד ולבנות לעסק את הפונקציה הבאה שנדרשת עבורו לצמיחה ולהתפתחות. ממליצה בחום לכל מי שרוצה להגדיל הכנסות ולקוחות להתייעץ איתו.</blockquote><figcaption><b>גל זילברמן ניסים</b>ייעוץ תקשורת אסטרטגית, קשרי משקיעים וגיוס הון</figcaption></figure>
+      <figure><blockquote>השתתפתי כבר בשתי סדנאות של קובי: לינקדאין למתחילים ולינקדאין למתקדמים. האיש מדבר לינקדאית שוטפת ורהוטה. מיישם את מה שהוא מלמד ורואים את זה בפרופיל שלו ובתפוצת הפוסטים שלו. הסדנאות משלבות את הידע הרחב והעדכני שלו בלינקדאין, עם ההבנה שלו כיועץ ומאמן עסקי ועם הרצון לחלוק את הידע שלו. שילוב מצוין ונדרש. מומלץ בחום.</blockquote><figcaption><b>נועה כהן אורלוב</b>מומחית מחשבים וסמארטפונים</figcaption></figure>
+      <figure><blockquote>סדנת הלינקדאין של קובי הנגישה לי את הנושא בצורה ברורה וקלה. התחלתי ליישם עוד בזמן הסדנה והתובנות מלוות אותי בעשייה. אלו שעתיים מרתקות בהן הוא פורש ברחוב לב את השימוש ברשת החברתית ואת המשנה שלו. ממליצה ליישום נכון, יעיל ואפקטיבי.</blockquote><figcaption><b>שרית קורץ דידי</b>מלווה מנהלים לבניית נוכחות וכריזמה</figcaption></figure>
+      <figure><blockquote>עברתי אצל קובי סדנת לינקדאין למתקדמים. אין ספק שלקובי ידע עשיר בתחום, אותו חלק איתנו בלב מלא. יצאתי עם המון שיעורי בית וחומר חדש ללמוד ולהעמיק. קובי שולט במטריה והוא האדם הנכון להתייעץ איתו בכל הנושא של לינקדאין, מפרטים טכניים ועד אסטרטגיות שיווק מורכבות ומתוחכמות. תודה רבה קובי על כל מה שחלקת עמנו את הידע והניסיון שלך בתחום.</blockquote><figcaption><b>סוזאנה ז׳וקוב, עו״ד</b>עורכת דין מקרקעין, צוואות וייפוי כוח מתמשך</figcaption></figure>
+      <figure><blockquote>יומיים של סדנת לינקדאין מעשירה ופורייה עם כלים פרקטיים. עבורי כבעלת עסק, סדנה מקצועית ומקיפה עם מחשבה מחוץ לקופסה, מתובלת בהרבה טיפים ועם ניסיון מהשטח. ישר כוח קובי, תודה ומומלץ בחום רב!</blockquote><figcaption><b>מיטל דהרי</b>מתווכת נדל״ן</figcaption></figure>
+      <figure><blockquote>עברתי אצל קובי סדנת לינקדאין. הסדנה הייתה סופר מקיפה, מהפרטים הקטנים ועד אסטרטגיות למציאת קהל היעד שלי בלינקדאין. קובי מקצוען ברמות הגבוהות ביותר ומעביר את האינפורמציה איתה הייתה לו נעימה מאוד ובגובה העיניים. ממליץ.</blockquote><figcaption><b>דודי נאמן</b>מאמן לפרודוקטיביות, עובדים ומנהלים</figcaption></figure>
+      <figure><blockquote>השתתפתי בסדנת לינקדאין בסיסית של קובי. הסדנה ניתנה על ציפיותיי ומעבר. קובי העביר מניסיונו ונתן המלצות כיצד לפעול בלינקדאין. קובי ענה בהרחבה על השאלות שהיו לי. קובי מתמצא היטב בלינקדאין על גרסאותיו השונות. סדנה מומלצת מאוד.</blockquote><figcaption><b>ידין ארץ</b>טכנאי סמארטפונים, מחשבים וטאבלטים</figcaption></figure>
     </div>
-    <p class="proof" style="font-size:16px">ההמלצות הן ממשתתפי סדנאות והרצאות קודמות של קובי (מתוך פרופיל הלינקדאין שלו), לא מהתהליך הזה. ציון ה-<bdi dir="ltr">10/10</bdi> הוא מפרופיל BizMakeBiz של קובי.</p>
+    <p class="wall-src rv" style="margin-top:44px">מתוך <a href="https://www.bizmakebiz.co.il/Members/a4c1d562-e5b5-42b5-b785-7234e4be6597/Opinions/" rel="noopener" target="_blank">חוות הדעת ב-BizMakeBiz</a> · ציון איכות <bdi dir="ltr">10/10</bdi>, על סמך 332 מדרגים</p>
+    <div class="wall rv">
+      <figure><blockquote>העברת באופן מקצועי את העקרונות החשובים לתחילת כניסה לעולם הזה, שמהר מאד יהווה הבסיס לפעולות רבות בחיים.</blockquote><figcaption><b>שרית זלמנוביץ</b>על הרצאה בנושא בינה מלאכותית</figcaption></figure>
+      <figure><blockquote>ההרצאה הייתה מרתקת, פותחת מחשבה ומניעה לתזוזה. יצאתי עם דף מלא משפטים מקדמים ופעולות לביצוע.</blockquote><figcaption><b>חלי לוי</b>כתיבה שיווקית אפקטיבית</figcaption></figure>
+      <figure><blockquote>הרצאה פרקטית, נעימה, מלאת ערך ומעניינת. מפגש מעניין, מעורר כיווני חשיבה שונים.</blockquote><figcaption><b>דני קוקוש</b>הדרכת מחשבים בקצב שלך</figcaption></figure>
+      <figure><blockquote>הרצאה עניינית, ממוקדת, מקצועית ופרקטית. ממליצה מאוד.</blockquote><figcaption><b>מיכל שטרית</b>MS Photography</figcaption></figure>
+      <figure><blockquote>ההרצאה והסדנה בנויות היטב, הדברים ברורים והערך רב.</blockquote><figcaption><b>רבקה פויכטונגר</b>בעלת עסק</figcaption></figure>
+      <figure><blockquote>קובי כרגיל נותן ערך רב, מעביר מסרים ברהיטות. שווה לשמוע תמיד.</blockquote><figcaption><b>ראובן ליבנה</b>בינה מלאכותית AI</figcaption></figure>
+    </div>
   </div>
 </section>
 
