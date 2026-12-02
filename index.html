@@ -176,6 +176,14 @@ video{width:100%;background:#000}
 .quotes blockquote::before{content:"”";display:block;font-size:3.4rem;line-height:.7;color:var(--gold);font-weight:900;margin-bottom:10px}
 .quotes figcaption{margin-top:16px;font-size:15px;color:var(--soft)}
 .quotes figcaption b{display:block;color:var(--gold);font-size:16px}
+.xp{margin-top:72px;padding-top:44px;border-top:1px solid var(--line-dark)}
+.xp h3{font-family:var(--serif);font-weight:900;font-size:clamp(1.5rem,2.8vw,2.1rem);line-height:1.2}
+.xp-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,4vw,56px);margin-top:30px}
+.xp-stats b{display:block;font:900 clamp(2.4rem,4.4vw,3.4rem)/1 var(--serif);color:var(--gold)}
+.xp-stats span{display:block;margin-top:8px;font-size:15.5px;line-height:1.5;color:var(--soft);max-width:24ch}
+.xp-list{list-style:none;margin-top:36px;display:grid;grid-template-columns:repeat(2,1fr);gap:0 clamp(28px,5vw,64px)}
+.xp-list li{padding:20px 0;border-top:1px solid var(--line-dark);font-size:17px;line-height:1.7;color:var(--soft)}
+.xp-list li b{display:block;color:var(--white);font-size:18px;margin-bottom:4px}
 .wall-src{margin-top:10px;font-size:15.5px;color:var(--soft)}
 .wall-src a{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .wall{column-count:2;column-gap:clamp(28px,5vw,64px);margin-top:20px;border-top:1px solid var(--line-dark)}
@@ -224,6 +232,7 @@ footer a{color:var(--soft)}
   .step .num{display:flex;align-items:baseline;gap:12px;font-size:3.4rem}
   .step .num small{margin:0}
   .wall{column-count:1}
+  .xp-stats,.xp-list{grid-template-columns:1fr}
   .trio,.quotes,.outs,.env{grid-template-columns:1fr}
   .trio div+div,.quotes figure+figure{padding-inline-start:0;border-inline-start:0;border-top:1px solid var(--line-dark);margin-top:28px}
   .trio div,.quotes figure{padding-inline-end:0}
@@ -273,7 +282,7 @@ footer a{color:var(--soft)}
       <li><span>פורמט</span><span>אונליין, בזום</span></li>
       <li><span>עלות</span><span><bdi dir="ltr">500</bdi> ₪ + מע״מ</span></li>
       <li class="gold"><span>לחברי ביז מייק ביז בלבד</span><span><bdi dir="ltr">715</bdi> קרדיטים באתר ביז</span></li>
-      <li><span>קהל יעד</span><span>בעלי עסקים שכבר פועלים</span></li>
+      <li><span>קהל יעד</span><span>בעלי עסקים שרוצים להצליח בחיים</span></li>
       <li><span>בנוסף</span><span>ליווי אישי 1:1</span></li>
       <li><span>כל מפגש</span><span>מוקלט, לצפייה חוזרת</span></li>
     </ul>
@@ -467,6 +476,22 @@ footer a{color:var(--soft)}
         <p class="lead">מאמן אישי ועסקי, מרצה ומנחה סדנאות. מלווה בעלי עסקים ואנשי מקצוע בבניית עסק שעובד בשבילם, ולא להפך: מהחזון והראש, דרך מיקוד ושיווק, ועד הרגלים שמחזיקים לאורך זמן.</p>
         <div class="cta-row" style="margin-top:28px"><a class="btn" href="#" data-wa data-place="about">בואו נדבר</a></div>
       </div>
+    </div>
+    <div class="xp rv">
+      <h3>למה קובי מומחה לליווי עסקים</h3>
+      <div class="xp-stats">
+        <div><b dir="ltr">18</b><span>שנות אימון וייעוץ עסקי, מאז 2008</span></div>
+        <div><b dir="ltr">200+</b><span>סוכנויות שיווק שליווה בתוכנית השותפים של גוגל ישראל</span></div>
+        <div><b dir="ltr">10/10</b><span>ציון איכות ב-BizMakeBiz, על סמך 332 מדרגים</span></div>
+      </div>
+      <ul class="xp-list">
+        <li><b>חשיבה אסטרטגית מהצבא.</b> קצין בחיל האוויר ובאגף התכנון והמבצעים בצה״ל, בתכנון אסטרטגי ומבצעי. את המשמעת של מטרה, תוכנית ומדידה הוא מביא לכל עסק.</li>
+        <li><b>השכלה עסקית.</b> תואר ראשון בכלכלה ולוגיסטיקה, תואר שני במנהל עסקים, ובוגר קורס דירקטורים.</li>
+        <li><b>ליווי בקנה מידה גדול.</b> במסגרת תוכנית השותפים של גוגל ישראל ליווה עסקית יותר מ-<bdi dir="ltr">200</bdi> סוכנויות שיווק, באימונים אישיים ובתהליכים קבוצתיים.</li>
+        <li><b>ידע שמיושם בשטח.</b> שיווק דיגיטלי, בניית משפכי שיווק, יישום מערכות CRM ושיפור תהליכים בעסק.</li>
+        <li><b>תהליך מותאם אישית, לא תבנית.</b> אין שני תהליכים זהים: מה שעבד מצוין לעסק אחד יכול להיות הדבר הלא נכון לאחר. לכן כל עסק מקבל דרך שנבנית עבורו.</li>
+        <li><b>במה, הרצאות והנחיה.</b> מרצה ומנחה פאנלים בנושא שיווק בכנסים עסקיים, מנחה סדנאות פיזיות ואונליין, ומאמן אונליין מאז <bdi dir="ltr">2014</bdi>.</li>
+      </ul>
     </div>
     <h3 class="quotes-h rv">מה אומרים משתתפי הסדנאות וההרצאות של קובי</h3>
     <p class="wall-src rv">מתוך <a href="https://il.linkedin.com/in/hayonkoby" rel="noopener" target="_blank">פרופיל הלינקדאין של קובי</a></p>
